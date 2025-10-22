@@ -1,2 +1,0 @@
-# VideoCutterPro
-VideoCutterPro
